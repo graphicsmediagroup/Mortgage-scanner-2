@@ -1,0 +1,217 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                   EXACT FILES TO UPLOAD TO GITHUB                           ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+COPY THESE FILES TO YOUR GITHUB REPO
+═══════════════════════════════════════════════════════════════════════════════
+
+When you create the GitHub repo, upload ONLY these files:
+
+ROOT LEVEL FILES (8 files):
+├── ✅ api.js
+├── ✅ package.json
+├── ✅ vercel.json
+├── ✅ .env.example
+├── ✅ .gitignore
+├── ✅ README.md
+├── ✅ setup.sh
+└── 📁 public/ (folder with files below)
+
+PUBLIC FOLDER (1 file):
+└── 📁 public/
+    └── ✅ index.html
+
+DO NOT UPLOAD:
+├── ❌ node_modules/ (automatically ignored by .gitignore)
+├── ❌ .env (keep locally only!)
+├── ❌ .DS_Store (Mac system file)
+└── ❌ Thumbs.db (Windows system file)
+
+
+HOW TO UPLOAD
+═══════════════════════════════════════════════════════════════════════════════
+
+METHOD 1: Using Git Command Line (Recommended)
+
+1. Download the mortgage-analyzer folder
+2. Open terminal in that folder
+3. Run these commands:
+
+    git init
+    git add .
+    git commit -m "Initial commit"
+    git branch -M main
+    git remote add origin https://github.com/YOUR_USERNAME/mortgage-analyzer.git
+    git push -u origin main
+
+
+METHOD 2: Using GitHub Web Interface (No Git Needed)
+
+1. Create repo at github.com/new
+2. Click "Add file" → "Upload files"
+3. Drag these files:
+   - api.js
+   - package.json
+   - vercel.json
+   - .env.example
+   - .gitignore
+   - README.md
+   - setup.sh
+
+4. Create folder "public" (click "Add file" → "Create new file")
+5. Upload index.html to public folder
+
+6. Click "Commit changes"
+
+
+METHOD 3: Using GitHub Desktop (GUI)
+
+1. Download GitHub Desktop (desktop.github.com)
+2. File → Clone Repository
+3. Create repo at github.com/new first
+4. Add the mortgage-analyzer folder
+5. Commit and push
+
+
+WHAT EACH FILE IS
+═══════════════════════════════════════════════════════════════════════════════
+
+api.js
+  • The backend server (Node.js + Express)
+  • Handles PDF uploads
+  • Sends to Claude AI
+  • Returns analysis
+  • ~50 lines of code
+
+package.json
+  • Lists all dependencies
+  • Tells npm what to install
+  • Contains start script
+  • Version info
+
+public/index.html
+  • The frontend website
+  • All HTML, CSS, JavaScript in one file
+  • Beautiful UI design
+  • ~400 lines
+
+vercel.json
+  • Configuration for Vercel deployment
+  • Tells Vercel how to run the app
+  • Routing configuration
+
+.env.example
+  • Template for environment variables
+  • Shows format needed
+  • User fills in their API key
+  • NEVER commit actual .env file
+
+.gitignore
+  • Tells git what NOT to upload
+  • Excludes node_modules (it's huge!)
+  • Excludes .env (keep API key secret!)
+  • Auto-generated files
+
+README.md
+  • Documentation and instructions
+  • How to run locally
+  • How to deploy
+  • Troubleshooting
+
+setup.sh
+  • Setup script for quick installation
+  • Optional, for convenience
+
+
+REPOSITORY STRUCTURE
+═══════════════════════════════════════════════════════════════════════════════
+
+After uploading, your GitHub repo should look like:
+
+mortgage-analyzer/
+├── README.md
+├── .gitignore
+├── .env.example
+├── api.js
+├── package.json
+├── vercel.json
+├── setup.sh
+└── public/
+    └── index.html
+
+
+VERIFY UPLOAD
+═══════════════════════════════════════════════════════════════════════════════
+
+After uploading, go to: https://github.com/YOUR_USERNAME/mortgage-analyzer
+
+You should see:
+1. All 8 root files listed
+2. public/ folder visible
+3. Green "Code" button available
+4. Option to "Clone or download"
+
+If you see all this, SUCCESS! ✅
+
+
+NEXT STEPS AFTER GITHUB
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Go to Vercel.com
+2. Click "New Project"
+3. Click "Import Git Repository"
+4. Select mortgage-analyzer
+5. Click "Deploy"
+6. Add ANTHROPIC_API_KEY environment variable
+7. Get live URL!
+
+See DEPLOY_GUIDE.md for detailed instructions.
+
+
+COMMON MISTAKES TO AVOID
+═══════════════════════════════════════════════════════════════════════════════
+
+❌ Don't upload node_modules/ (it's 200MB+)
+   → It's in .gitignore, so won't upload anyway
+
+❌ Don't upload .env file (contains API key!)
+   → Only upload .env.example
+
+❌ Don't upload .DS_Store (Mac)
+   → Automatically ignored
+
+❌ Don't create repo before running git commands
+   → Create repo on github.com first, then push
+
+❌ Don't forget to replace YOUR_USERNAME
+   → Use your actual GitHub username in the git remote command
+
+
+FILE SIZES FOR REFERENCE
+═══════════════════════════════════════════════════════════════════════════════
+
+api.js              ~3 KB
+package.json        ~0.5 KB
+index.html          ~15 KB
+vercel.json         <1 KB
+.env.example        <1 KB
+.gitignore          <1 KB
+README.md           ~4 KB
+setup.sh            <1 KB
+
+TOTAL:              ~25 KB (very small!)
+
+When you run npm install locally, node_modules becomes ~200MB, but that's
+NOT uploaded to GitHub (that's why .gitignore exists).
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+That's it! You now know exactly which files to upload and how.
+
+Questions? See GITHUB_UPLOAD_INSTRUCTIONS.md
+
+═══════════════════════════════════════════════════════════════════════════════
